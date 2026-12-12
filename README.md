@@ -1,6 +1,5 @@
-# 16-bit Reconfigurable CORDIC Processor — B.Tech FYP (NIT Silchar)
+# 16-bit Reconfigurable CORDIC Processor 
 
-Jitamanyu Phukan, Kasish Sahu · Supervisor: Dr. S. K. Tripathy
 
 One CORDIC datapath that computes cos, sin, atan, magnitude, multiply, divide, cosh, sinh,
 exp, tanh, sigmoid, ReLU and leaky ReLU in 16-bit fixed point (Q2.14). Built twice, from the
@@ -71,10 +70,3 @@ Processor (`op`): 0 RAW engine access, 1 cosh, 2 sinh, 3 exp, 4 tanh, 5 sigmoid,
 Valid input range: |x| ≤ 1.118 for hyperbolic functions (clamped), exp saturates above ≈0.69,
 sigmoid accepts the full ±2 range.
 
-## How to run
-
-1. Simulation: double-click `02_verification\run_all_sims.bat` (needs python + numpy, iverilog, vvp).
-   Every block must end in `RESULT: ALL PASS`.
-2. Vivado (GUI Tcl Console, or Vivado Tcl Shell) → `cd E:/cordic_fyp/03_fpga_vivado` → `source vivado_iterative.tcl` (or `vivado_pipelined.tcl`).
-3. If you change width or iterations, edit the numbers in step [1/7] and [2/7] of the .bat, re-run,
-   and change `localparam WIDTH` in the testbenches to match.
