@@ -1,0 +1,5 @@
+    Hinst Name             Module Name                         Inst Count           Total Area
+-------------------------------------------------------------------------------------------
+cordic_processor_pipelined                                          10141           359592.576
+ u_engine_a                pipelined_cordic_WIDTH16_TAG_W3           5525           199117.184
+ u_engine_b                pipelined_cordic_WIDTH16_TAG_W3_197       4108           145974.528

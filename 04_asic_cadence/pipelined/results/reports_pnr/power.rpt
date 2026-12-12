@@ -1,0 +1,97 @@
+*----------------------------------------------------------------------------------------
+*	Innovus 20.14-s095_1 (64bit) 04/19/2021 14:41 (Linux 2.6.32-431.11.2.el6.x86_64)
+*	
+*
+* 	Date & Time:	2026-Nov-23 16:21:57 (2026-Nov-23 10:51:57 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: cordic_processor_pipelined
+*
+*	Liberty Libraries used: 
+*	        setup_view: /home/install/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/6M1L/liberty/lib_flow_ss/tsl18fs120_scl_ss.lib
+*
+*	Power Domain used: 
+*              Rail:        VDD      Voltage:       1.62 
+*
+*       Power View : setup_view
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: 0.200000
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile reports_pnr/power.rpt
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:       27.33695697 	   69.1248%
+Total Switching Power:      12.20192314 	   30.8540%
+Total Leakage Power:         0.00836134 	    0.0211%
+Total Power:                39.54724175 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                         17.89       1.704    0.003574       19.59       49.54 
+Macro                                  0           0           0           0           0 
+IO                                     0           0           0           0           0 
+Combinational                      7.726       7.078    0.004451       14.81       37.44 
+Clock (Combinational)              1.726        3.42   0.0003356       5.146       13.01 
+Clock (Sequential)                     0           0           0           0           0 
+-----------------------------------------------------------------------------------------
+Total                              27.34        12.2    0.008361       39.55         100 
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                      1.62      27.34        12.2    0.008361       39.55         100 
+
+
+Clock                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+clk                                1.726        3.42   0.0003356       5.146       13.01 
+-----------------------------------------------------------------------------------------
+Total (excluding duplicates)       1.726        3.42   0.0003356       5.146       13.01 
+-----------------------------------------------------------------------------------------
+Clock: clk
+Clock Period: 0.010000 usec 
+Clock Toggle Rate:   200.0000 Mhz 
+Clock Static Probability:  0.5000
+
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+*                Highest Average Power:       CTS_ccl_a_buf_00153 (bufbdf):           0.1108 
+*                Highest Leakage Power: u_engine_a/FE_PHC4349_n_140 (bufbdk):        9.023e-06 
+*          Total Cap:      2.82369e-10 F
+*          Total instances in design: 10141
+*          Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+*          Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+

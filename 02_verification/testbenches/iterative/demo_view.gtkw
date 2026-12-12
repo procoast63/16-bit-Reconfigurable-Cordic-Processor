@@ -1,0 +1,45 @@
+[*]
+[*] demo_view.gtkw -- GTKWave layout for wave_demo.vcd (open: gtkwave wave_demo.vcd demo_view.gtkw)
+[*]
+[dumpfile] "wave_demo.vcd"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+*-17.650000 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_demo_waveform.
+[sst_width] 200
+[signals_width] 230
+[sst_expanded] 1
+[sst_vpaned_height] 260
+@28
+tb_demo_waveform.clk
+tb_demo_waveform.start
+@22
+tb_demo_waveform.coord[1:0]
+@28
+tb_demo_waveform.vectoring
+@24
+tb_demo_waveform.dut.step[5:0]
+@420
+tb_demo_waveform.dut.x_r[15:0]
+tb_demo_waveform.dut.y_r[15:0]
+tb_demo_waveform.dut.z_r[15:0]
+@8420
+tb_demo_waveform.x_val
+@20000
+-
+-
+@8420
+tb_demo_waveform.y_val
+@20000
+-
+-
+@8420
+tb_demo_waveform.z_val
+@20000
+-
+-
+@28
+tb_demo_waveform.done
+[pattern_trace] 1
+[pattern_trace] 0

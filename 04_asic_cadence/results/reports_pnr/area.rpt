@@ -1,0 +1,5 @@
+    Hinst Name       Module Name              Inst Count           Total Area
+--------------------------------------------------------------------------
+cordic_chip                                         1629            56692.608
+ u_core              cordic_processor_WIDTH16       1404            46023.936
+  u_core/u_engine    unified_cordic_WIDTH16          804            25266.752
